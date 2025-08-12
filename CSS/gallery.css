@@ -1,0 +1,1552 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Caveat:wght@458&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Grechen+Fuemen&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moon+Dance&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Playwrite+IT+Moderna:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sigmar&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bgcolor: #000;
+    --bgcolor: #9d8a47;
+    --ffamily: 'Arial', sans-serif;
+    --sfamily: "Grechen Fuemen", cursive;
+    --cfamily: "Dancing Script", cursive;
+}
+
+body {
+    font-family: var(--ffamily);
+    background-color: #000;
+    color: #fff;
+
+}
+
+.viewpage1 {
+    /* border: 2px solid red; */
+    border-bottom: 1px solid rgb(65, 64, 64);
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    width: 100%;
+    height: 15%;
+    border: 2px solid rgb(8, 6, 6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+.nav1 {
+    /* border: 2px solid rgb(207, 196, 196); */
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.nav1 .logo {
+    width: 15%;
+}
+
+.nav1 .logo img {
+    width: 100%;
+    height: 100%;
+}
+
+.nav1 ul {
+    /* border: 2px solid rgb(207, 196, 196); */
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav1 ul li {
+    /* text-decoration: none; */
+    list-style: none;
+}
+
+.nav1 ul li a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: "Grechen Fuemen", cursive;
+
+}
+
+.nav1 ul li :hover {
+    color: #9d8a47;
+}
+
+
+.nav2 {
+    /* border: 2px solid rgb(207, 196, 196); */
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 20px;
+}
+
+.nav2 :hover {
+    transform: scale(1.2);
+    color: #9d8a47;
+}
+
+.nav2 .fa-bars {
+    display: none;
+    color: snow;
+}
+
+/* viewpage2 */
+.viewpage2 {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 85vh;
+}
+
+.viewpage2 .img {
+    /* border: 2px solid green; */
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/gallery\ bg.jpg);
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.viewpage2 .img h2 {
+    /* border: 2px solid red; */
+    width: 70%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 120px;
+    font-family: "Caveat", cursive;
+    
+}
+
+.viewpage2 .img h2 p {
+    color: black;
+    font-size: 60px;
+}
+
+/* viewpage3 */
+.viewpage3 {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 100vh;
+}
+
+.viewpage3 .card {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.viewpage3 .card .box {
+    /* border: 2px solid rgb(153, 9, 9); */
+    width: 30%;
+    height: 90%;
+
+}
+
+
+.viewpage3 .card .box #box1 {
+    width: 100%;
+    height: 85%;
+    background-image: url(../images/for_her.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+.viewpage3 .card .box #box2 {
+    width: 100%;
+    height: 85%;
+    background-image: url(../images/for_him.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+.viewpage3 .card .box #box3 {
+    width: 100%;
+    height: 85%;
+    background-image: url(../images/unisex.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+.viewpage3 .card .box a {
+    text-decoration: none;
+}
+
+.viewpage3 .card .box h2 {
+    /* border: 2px solid red; */
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Caveat", cursive;
+    font-size: 40px;
+    background-color: #a08c45;
+    color: black;
+
+}
+
+/* viewpage4 women */
+.viewpage4 {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 800vh;
+}
+
+.viewpage4 .container {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 100%;
+
+}
+
+.viewpage4 .container .card1 {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 266vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.viewpage4 .container .card1 .box {
+    border: 2px solid snow;
+    border-radius: 20px;
+    width: 24%;
+    height: 24%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card1 .box .top {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 73%;
+
+}
+
+.viewpage4 .container .card1 .box .top #box1 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+
+    background-image: url(../images/w1.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.viewpage4 .container .card1 .box .top #box2 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w2.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box3 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w3.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box4 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w4.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box5 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w5.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box6 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w6.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box7 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w7.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box8 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w8.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box9 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w9.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box10 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w10.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box11 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w11.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box12 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w12.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box13 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w13.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box14 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w14.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box15 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w15.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .top #box16 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/w16.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card1 .box .bottom {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card1 .box .bottom p {
+    border-bottom: 1px solid white;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card1 .box button {
+    border: 1px solid black;
+    width: 90%;
+    height: 12%;
+    background-color: rgb(54, 7, 7);
+    color: snow;
+    font-size: 17px;
+}
+
+.viewpage4 .container .card1 .box button:hover {
+    color: black;
+    background-color: #9d8a47;
+}
+
+/* card2 */
+.viewpage4 .container .card2 {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 266vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+
+.viewpage4 .container .card2 .box {
+    border: 2px solid snow;
+    width: 24%;
+    height: 24%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.viewpage4 .container .card2 .box .top {
+    width: 100%;
+    height: 75%;
+
+}
+
+.viewpage4 .container .card2 .box .top #box1 {
+    height: 100%;
+    height: 100%;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+
+    background-image: url(../images/men1.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.viewpage4 .container .card2 .box .top #box2 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men2.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box3 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men3.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box4 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men4.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box5 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men5.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box6 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men6.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box7 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men7.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box8 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men8.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box9 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men9.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box10 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men10.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box11 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men11.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box12 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men12.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box13 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men13.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box14 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men14.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box15 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men15.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .top #box16 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/men16.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card2 .box .bottom {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card2 .box .bottom p {
+    border-bottom: 1px solid white;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card2 .box button {
+    border: 1px solid black;
+    width: 90%;
+    height: 12%;
+    background-color: rgb(54, 7, 7);
+    color: snow;
+    font-size: 17px;
+}
+
+.viewpage4 .container .card2 .box button:hover {
+    color: black;
+    background-color: #9d8a47;
+}
+
+/* card3 */
+.viewpage4 .container .card3 {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 266vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.viewpage4 .container .card3 .box {
+    border: 2px solid snow;
+    width: 24%;
+    height: 24%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.viewpage4 .container .card3 .box .top {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 75%;
+
+}
+
+
+.viewpage4 .container .card3 .box .top #box1 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+
+    background-image: url(../images/u1.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.viewpage4 .container .card3 .box .top #box2 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u2.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box3 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u3.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box4 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u4.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box5 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u5.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box6 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u6.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box7 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u7.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box8 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u8.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box9 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u9.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box10 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u10.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box11 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u1.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box12 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u2.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box13 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u3.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box14 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u4.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box15 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u5.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .top #box16 {
+    /* border: 2px solid red; */
+    height: 100%;
+    height: 100%;
+    background-image: url(../images/u6.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 17px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.viewpage4 .container .card3 .box .bottom {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card3 .box .bottom p {
+    border-bottom: 1px solid white;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.viewpage4 .container .card3 .box button {
+    border: 1px solid black;
+    width: 90%;
+    height: 12%;
+    background-color: rgb(54, 7, 7);
+    color: snow;
+    font-size: 17px;
+}
+
+.viewpage4 .container .card3 .box button:hover {
+    color: black;
+    background-color: #9d8a47;
+}
+
+/* footer */
+.footer {
+    width: 100%;
+    height: 70vh;
+    padding: 40px 60px;
+    background-color: #1e1e1e;
+}
+
+.subscribe-section {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subscribe-section h2 {
+    font-size: 32px;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #888;
+    padding-bottom: 10px;
+}
+
+.subscribe-form input {
+    flex: 1;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.subscribe-form input::placeholder {
+    color: #bbb;
+}
+
+.subscribe-form button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 30px 0;
+}
+
+.footer-content {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-brand {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    line-height: 25px;
+}
+
+.footer-brand .social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon {
+    width: 35px;
+    height: 35px;
+    background-color: #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+}
+
+.footer-links {
+    /* border: 2px solid green; */
+    width: 55%;
+    height: 100%;
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    line-height: 20px;
+}
+
+.link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.link-group h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.link-group a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.link-group a:hover {
+    color: orange;
+}
+
+
+
+
+
+/* mediaquery */
+/* ipad air */
+@media all and (max-width:992px) {
+    .viewpage1 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 15vh;
+    }
+
+    .viewpage1 .nav1 ul {
+        display: none;
+    }
+
+    .viewpage1 .nav1 {
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 100%;
+    }
+
+    .viewpage1 .nav1 .logo {
+        /* border: 2px solid red; */
+        width: 100%;
+
+    }
+
+    .viewpage1 .nav1 .logo img {
+        /* border: 2px solid red; */
+        width: 50%;
+        /* height: 50% !important; */
+    }
+
+    .viewpage1 .nav2 {
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 100%;
+    }
+
+    .viewpage1 .nav2 i {
+        /* border: 2px solid green; */
+        width: 10%;
+        height: 100% !important;
+        font-size: 30px;
+    }
+
+    .viewpage2 {
+        /* border: 2px solid red; */
+        height: 65vh;
+    }
+
+    .viewpage2 .img h2 {
+        /* border: 2px solid red; */
+        font-size: 90px;
+    }
+
+    /* viewpage3 */
+    .viewpage3 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 200vh;
+    }
+
+    .viewpage3 .card {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+    }
+
+    .viewpage3 .card .box {
+        /* border: 2px solid red; */
+        width: 80%;
+        height: 32.5%;
+    }
+
+    /* viewpage4 */
+    .viewpage4 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 1500vh;
+
+    }
+
+    .viewpage4 .container {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 100%;
+    }
+
+    .viewpage4 .container .card1 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 500vh;
+    }
+
+    .viewpage4 .container .card1 .box {
+        width: 45%;
+        height: 11%;
+
+    }
+
+    .viewpage4 .container .card2 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 500vh;
+    }
+
+    .viewpage4 .container .card2 .box {
+        width: 45%;
+        height: 11%;
+
+    }
+
+    .viewpage4 .container .card3 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 500vh;
+    }
+
+    .viewpage4 .container .card3 .box {
+        width: 45%;
+        height: 11%;
+
+    }
+
+ /* footer */
+  .footer {
+    height: 65vh;
+  }
+  .footer .subscribe-section{
+    height: 20%;
+  }
+   .footer .footer-content{
+    height: 30%;
+
+   }
+   .footer .footer-links{
+    width: 100%;
+   }
+
+}
+
+
+
+
+/* ipad mini */
+@media all and (max-width:768px) {
+    .viewpage1 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 15vh;
+    }
+
+    .viewpage1 .nav1 ul {
+        display: none;
+    }
+
+    .viewpage1 .nav1 {
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 100%;
+    }
+
+    .viewpage1 .nav1 .logo {
+        /* border: 2px solid red; */
+        width: 100%;
+
+    }
+
+    .viewpage1 .nav1 .logo img {
+        /* border: 2px solid red; */
+        width: 50%;
+        /* height: 50% !important; */
+    }
+
+    .viewpage1 .nav2 {
+        /* border: 2px solid red; */
+        width: 50%;
+        height: 100%;
+    }
+
+    .viewpage1 .nav2 i {
+        /* border: 2px solid green; */
+        width: 10%;
+        height: 100% !important;
+        font-size: 30px;
+    }
+
+    .viewpage2 {
+        /* border: 2px solid red; */
+        height: 65vh;
+    }
+
+    .viewpage2 .img h2 {
+        /* border: 2px solid red; */
+        font-size: 90px;
+    }
+
+    /* viewpage3 */
+    .viewpage3 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 200vh;
+    }
+
+    .viewpage3 .card {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+    }
+
+    .viewpage3 .card .box {
+        /* border: 2px solid red; */
+        width: 80%;
+        height: 32.5%;
+    }
+
+    /* viewpage4 */
+    .viewpage4 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 1500vh;
+
+    }
+
+    .viewpage4 .container {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 100%;
+    }
+
+    .viewpage4 .container .card1 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 500vh;
+    }
+
+    .viewpage4 .container .card1 .box {
+        width: 45%;
+        height: 11%;
+
+    }
+
+    .viewpage4 .container .card2 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 500vh;
+    }
+
+    .viewpage4 .container .card2 .box {
+        width: 45%;
+        height: 11%;
+
+    }
+
+    .viewpage4 .container .card3 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 500vh;
+    }
+
+    .viewpage4 .container .card3 .box {
+        width: 45%;
+        height: 11%;
+
+    }
+
+     /* footer */
+  .footer {
+    height: 65vh;
+  }
+  .footer .subscribe-section{
+    height: 20%;
+  }
+   .footer .footer-content{
+    height: 30%;
+
+   }
+   .footer .footer-links{
+    width: 100%;
+   }
+}
+
+
+
+/* iphone se */
+@media all and (max-width:567px) {
+
+    .viewpage1 .nav2 {
+        height: 100%;
+        width: 30%;
+    }
+
+    .nav2 .fa-magnifying-glass {
+        display: none;
+    }
+
+    .nav2 .fa-user {
+        display: none;
+    }
+
+    .nav2 .fa-cart-shopping {
+        display: none;
+    }
+
+    .viewpage1 .nav2 .fa-bars {
+        /* border: 2px solid red; */
+        font-size: 25px;
+        display: flex;
+        margin-bottom: 20px;
+    }
+
+    .viewpage2 {
+        /* border: 2px solid red; */
+        height: 65vh;
+    }
+
+    .viewpage2 .img h2 {
+        width: 70%;
+        /* border: 2px solid red; */
+        font-size: 50px;
+    }
+
+    .viewpage2 .img h2 p {
+        font-size: 35px;
+    }
+
+    /* viewpage3 */
+    .viewpage3 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 200vh;
+    }
+
+    .viewpage3 .card {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+    }
+
+    .viewpage3 .card .box {
+        /* border: 2px solid red; */
+        width: 80%;
+        height: 32.5%;
+    }
+
+    /* viewpage4 */
+    .viewpage4 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 3000vh;
+    }
+
+    .viewpage4 .container {
+        width: 100%;
+        height: 100%;
+    }
+
+    .viewpage4 .container .card1 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 1000vh;
+    }
+
+    .viewpage4 .container .card1 .box {
+        /* border: 1px solid red; */
+        width: 90%;
+        height: 6%;
+    }
+
+    .viewpage4 .container .card2 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 1000vh;
+    }
+
+    .viewpage4 .container .card2 .box {
+        /* border: 1px solid red; */
+        width: 90%;
+        height: 6%;
+    }
+
+    .viewpage4 .container .card3 {
+        /* border: 2px solid red; */
+        width: 100%;
+        height: 1000vh;
+    }
+
+    .viewpage4 .container .card3 .box {
+        /* border: 1px solid red; */
+        width: 90%;
+        height: 6%;
+    }
+
+
+    /* footer */
+  .footer {
+    width: 100%;
+    height: 150vh;
+    padding: 20px;
+  }
+  .footer .subscribe-section{
+    width: 100%;
+    height: 5%;
+  }
+  .footer .subscribe-section h2{
+    font-size: 20px;
+  }
+   .footer .subscribe-section .subscribe-form{
+    width: 100%;
+   } 
+    .footer .footer-content{
+      width: 100%;
+      height: 20%;
+    }
+    .footer .footer-content .footer-brand{
+      width: 100%;
+
+    }
+    .footer .footer-links{
+      height: 100%;
+    }
+    .footer .footer-links .link-group{
+      width: 100%;
+    }
+
+}
